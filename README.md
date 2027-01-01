@@ -3,7 +3,7 @@
 Uses a MPU6050 module to create lines in Blender as the module is moved around.
 
 This is what a "drawing" looks like:
-![alt text][https://github.com/SaiSathwik-K/mpu6050-blender/blob/main/pic_1.png "Blender viewport with what I was able to draw"]
+![alt text][pic_1.png "Blender viewport with the drawing"]
 
 Circuit connections: 
 
