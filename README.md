@@ -13,3 +13,5 @@ Circuit connections:
 | GND   | GND |  
 | SCL | A4      |
 | SDA | A5   |
+
+LLM assisted code has been used
